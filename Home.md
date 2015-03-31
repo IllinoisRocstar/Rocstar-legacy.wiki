@@ -36,7 +36,3 @@ Navigation links
 [Related Work](Related Work)
 [Reading and References](Reading and References)
 [Rocstar Funding](Funding)
-
----
-
-[[download_button]]
