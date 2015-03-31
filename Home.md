@@ -9,6 +9,7 @@ Info about the parallel coupled multiphysics simulation application
 ***Rocstar*** is a multiphysics simulation application designed to do fluid-structure interaction (FSI) across moving, reacting interfaces. ***Rocstar*** couples multiple domain-specific simulation packages and disparately discretized domains and provides several simulation-supporting services including conservative and accurate data transfer, surface propagation, and parallel I/O. ***Rocstar*** is MPI parallel and routinely executes large simulations on massively parallel platforms. ***Rocstar*** was originally developed at the University of Illinois Center for Simulation of Advanced Rockets (CSAR) under Department of Energy ASCI funding. Ongoing development of ***Rocstar*** is conducted by [Illinois Rocstar LLC](http://www.illinoisrocstar.com/) [development team](Members) with company IR&D and continued DOE SBIR funding.
 
 ***
+![](RSRMIgnition-300x225.jpg)
 [[img src=RSRMIgnition-300x225.jpg height=225 width=300]] [[img src=Nozzle-1-300x198.png height=198 width=300]]
 *(Left) Space Shuttle Reusable Solid Rocket Motor (RSRM) 0.7 s after ignition showing temperature contours within star grain and down center bore. (Right) Simulation of BATES motor nozzle visualizing aluminum and aluminum oxide particulates passing into and through nozzle.*
 
